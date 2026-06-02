@@ -28,8 +28,8 @@ new g_iOldFlags[33];
 public plugin_init() {
     register_plugin(PLUGIN_NAME, PLUGIN_VERSION, PLUGIN_AUTHOR);
 
-    register_clcmd("say /slowdown", "cmdSlowdownMenu");
-    register_clcmd("say_team /slowdown", "cmdSlowdownMenu");
+    register_clcmd("say /slowdownsingle", "cmdSlowdownMenu");
+    register_clcmd("say_team /slowdownsingle", "cmdSlowdownMenu");
 
     register_forward(FM_CmdStart, "fw_CmdStart");
 }
